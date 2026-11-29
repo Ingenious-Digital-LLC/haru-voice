@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.log
+dist/
+build/
+.worktrees/
+samples/
+__pycache__/
