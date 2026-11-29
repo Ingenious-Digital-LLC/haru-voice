@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" role="img" aria-label="Offline first-audio offset by turn">
+<g font-family="sans-serif" font-size="13" fill="currentColor">
+<text x="16" y="25" font-size="16">Offline first-audio offset by turn</text>
+<text x="16" y="47">Opening: from dialogue submit. Caller turns: from caller end-frame submit.</text>
+<path d="M 300.91 56 V 262" stroke="currentColor"/>
+<text x="16" y="76">Slot: opening</text>
+<path d="M 300.91 72 H 536.11" stroke="currentColor" stroke-width="8"/>
+<text x="542.11" y="76">655 ms</text>
+<text x="16" y="104">Slot: name confirmation</text>
+<path d="M 300.91 100 H 346.15" stroke="currentColor" stroke-width="8"/>
+<text x="352.15" y="104">126 ms</text>
+<text x="16" y="132">Slot: Thursday at 2 PM</text>
+<path d="M 300.91 128 H 286.55" stroke="currentColor" stroke-width="8"/>
+<text x="306.91" y="132">-40 ms</text>
+<text x="16" y="160">Callback: opening</text>
+<path d="M 300.91 156 H 514.57" stroke="currentColor" stroke-width="8"/>
+<text x="520.57" y="160">595 ms</text>
+<text x="16" y="188">Callback: name confirmation</text>
+<path d="M 300.91 184 H 344.00" stroke="currentColor" stroke-width="8"/>
+<text x="350.00" y="188">120 ms</text>
+<text x="16" y="216">Callback: call me later</text>
+<path d="M 300.91 212 H 272.54" stroke="currentColor" stroke-width="8"/>
+<text x="306.91" y="216">-79 ms</text>
+<text x="16" y="244">Callback: tomorrow at 3 PM</text>
+<path d="M 300.91 240 H 631.99" stroke="currentColor" stroke-width="8"/>
+<text x="637.99" y="244">922 ms</text>
+<text x="16" y="280">Negative offsets indicate overlap.</text>
+</g>
+</svg>

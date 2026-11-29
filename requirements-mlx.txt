@@ -1,0 +1,25 @@
+# Apple Silicon macOS, CPython 3.12.16
+anyio==4.16.0
+cffi==2.1.1
+click==8.5.1
+filelock==4.3.2
+fsspec==2026.9.0
+h11==0.16.0
+haru-speech-mlx @ git+https://github.com/higurashi-ai/Haru.git@7fe6b7665f8bf035998f401f8cb779fbe53f2751#subdirectory=haru_mlx
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface-hub==2.5.0
+idna==3.20
+mlx==0.32.5
+mlx-metal==0.32.5
+numpy==2.5.5
+packaging==26.4
+pycparser==3.12
+pyyaml==6.0.4
+scipy==1.18.1
+soundfile==0.14.0
+tokenizers==0.23.3
+tqdm==4.70.1
+truststore==0.10.5
+typing-extensions==4.16.0

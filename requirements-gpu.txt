@@ -1,0 +1,11 @@
+# GPU lane Python uses only the standard library.
+# External Linux x86-64 Vulkan dependencies (not Python packages):
+# speech.cpp v0.11.2, worker protocol 4
+# https://github.com/nyosegawa/speech.cpp/releases/download/v0.11.2/speech-0.11.2-linux-x64-vulkan.zip
+# SHA-256: 28e6841c650c8a4d7c5be06b8e34eb2f14d43f8b26d52fc73f24b504875dc12d
+# Haru-4B Q8_0 checkpoint, revision fc026182f7bbfaa0400b2d44358a5e9e327b957f
+# https://huggingface.co/sakasegawa/Haru-4B-GGUF/resolve/fc026182f7bbfaa0400b2d44358a5e9e327b957f/Haru-4B-Q8_0.gguf
+# SHA-256: c372a527e63ca4251429a48863535b8bca03ebd6f414bbf31f28a9d175349934
+# eSpeak NG 1.51; FFmpeg 7.0.2
+# NVIDIA Vulkan driver with nvidia-smi and GNU time are system prerequisites.
+# Phase 0 did not record their versions or the GPU-lane Python patch version.
